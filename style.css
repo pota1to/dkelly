@@ -254,3 +254,9 @@ p {
 .footer p {
     color: white; /* Ensure text is white */
 }
+
+@media (min-width: 768px) {
+    .about-grid { grid-template-columns: 1fr 1fr; gap: 4rem; }
+    .why-us-grid { grid-template-columns: 1fr 1fr; gap: 4rem; }
+    .services-grid { grid-template-columns: repeat(3, 1fr); gap: 2rem; } /* Web: 3 columns */
+    .service-img { height: 200px; }}
